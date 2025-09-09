@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Rata-rata</title>
+</head>
+<body>
+	<h3>Rata-rata</h3>
+	Pelajaran 1 : <input type="text" id="s1"><br>
+	Pelajaran 2 : <input type="text" id="s2"><br>
+	Pelajaran 3 : <input type="text" id="s3"><br>
+	Pelajaran 4 : <input type="text" id="s4"><br>
+	Pelajaran 5 : <input type="text" id="s5"><br>
+	
+	<button onclick="hitung()">Hitung</button>
+
+	<script>
+    function hitung() {
+      var s1 = Number(document.getElementById("s1").value);
+      var s2 = Number(document.getElementById("s2").value);
+      var s3 = Number(document.getElementById("s3").value);
+      var s4 = Number(document.getElementById("s4").value);
+      var s5 = Number(document.getElementById("s5").value);
+		
+		 var average = (s1 + s2 + s3 + s4 + s5) / 5;
+
+		 document.getElementById("hasil").innerHTML = average;
+		}
+
+	</script>
+
+	<p>Rata-rata dari 5 pelajaran adalah : <span id="hasil"></span></p>
+
+</body>
+</html>
